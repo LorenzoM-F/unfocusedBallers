@@ -27,6 +27,7 @@
     "vite": "6.4.6"
   },
   "overrides": {
-    "picomatch@^2.0.0": "2.3.2"
+    "picomatch@^2.0.0": "2.3.2",
+    "@babel/runtime@7.0.0": "7.29.20"
   }
 }
